@@ -3,7 +3,6 @@
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 
-// The matrix transform is 6 columns over because the left half is 6 columns wide.
 &default_transform {
 	col-offset = <6>;
 };
@@ -37,12 +36,15 @@
     status = "okay";
 };
 
-// https://github.com/badjeff/zmk-pmw3610-driver
 / {
     trackball_listener: trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
 
+        // Базовое движение курсора (можно подкрутить цифры)
+        input-processors = <&zip_xy_scaler 3 2>;   // чуть быстрее обычного
+
+        // Скролл на слое 2
         scroller {
             layers = <2>;
             input-processors = <
