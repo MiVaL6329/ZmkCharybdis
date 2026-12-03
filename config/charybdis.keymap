@@ -28,33 +28,32 @@
         bluetooth_0 {
             bindings = <&bt BT_SEL 0>;
             key-positions = <42 1>;
-            timeout-ms = <150>
+            timeout-ms = <150>;
         };
 
         bluetooth_1 {
             bindings = <&bt BT_SEL 1>;
             key-positions = <42 2>;
-            timeout-ms = <150>
+            timeout-ms = <150>;
         };
 
         bluetooth_2 {
             bindings = <&bt BT_SEL 2>;
             key-positions = <42 3>;
-            timeout-ms = <150>
+            timeout-ms = <150>;
         };
 
         clear_all_bluetooth {
             bindings = <&bt BT_CLR_ALL>;
             key-positions = <42 11>;
-            timeout-ms = <150>
+            timeout-ms = <150>;
         };
 
         usb_ili_bluetooth {
             bindings = <&out OUT_TOG>;
             key-positions = <42 41>;
-            timeout-ms = <150>
+            timeout-ms = <150>;
         };
-    };
 
     keymap {
         compatible = "zmk,keymap";
