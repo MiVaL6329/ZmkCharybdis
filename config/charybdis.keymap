@@ -54,6 +54,7 @@
             key-positions = <42 41>;
             timeout-ms = <150>;
         };
+    };
 
     keymap {
         compatible = "zmk,keymap";
@@ -86,8 +87,8 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &LC(C)  &trans
-                                &trans  &trans    &LC(V)
+                        &trans  &trans  &trans    &kp LC(C)  &trans
+                                &trans  &trans    &kp LC(V)
             >;
         };
     };
