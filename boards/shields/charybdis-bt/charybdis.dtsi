@@ -3,11 +3,13 @@
 
 / {
     chosen {
+
         zmk,kscan = &kscan0;
 
-    zmk,matrix_transform = &default_transform;
+	    zmk,matrix_transform = &default_transform;
 
-    zmk,physical-layout = &charybdis_physical_layout;
+  	  zmk,physical-layout = &charybdis_physical_layout;
+
     };
 
     vbatt: vbatt {
